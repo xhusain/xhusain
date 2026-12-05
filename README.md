@@ -37,7 +37,7 @@ const hussain = {
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:3B82F6,100:06B6D4&height=3&section=header" width="100%" alt="" />
 
-## 🛠️ Tech stack
+## Tech stack
 
 <div align="center">
 
@@ -104,7 +104,7 @@ const hussain = {
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:3B82F6,100:06B6D4&height=3&section=header" width="100%" alt="" />
 
-## Featured projects                                                                            📂 
+## Featured projects                                                                             
 
 <table>
 <tr>
@@ -163,7 +163,7 @@ Food-ordering platform with restaurant browsing, cart management, order placemen
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:3B82F6,100:06B6D4&height=3&section=header" width="100%" alt="" />
 
-## 📊 GitHub stats
+## GitHub stats
 
 <div align="center">
 
@@ -199,7 +199,7 @@ Food-ordering platform with restaurant browsing, cart management, order placemen
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:3B82F6,100:06B6D4&height=3&section=header" width="100%" alt="" />
 
-## 🤝 Let's connect
+## Let's connect
 
 <div align="center">
 
