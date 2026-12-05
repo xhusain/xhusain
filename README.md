@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:3B82F6,100:06B6D4&height=200&section=header&text=Hussain%20Abdullah&fontSize=44&fontColor=ffffff&fontAlignY=34&desc=Full-Stack%20Developer%20%C2%B7%20AI%20Applications&descAlignY=54&descSize=16" width="100%" alt="Hussain Abdullah" />
 
 <a href="https://github.com/xhusain">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=7C3AED&center=true&vCenter=true&width=620&lines=Full-Stack+Developer;AI+Application+Builder;TypeScript+%E2%80%A2+Python+%E2%80%A2+Java;I+ship+products%2C+not+demos" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=7C3AED&center=true&vCenter=true&width=620&lines=Full-Stack+Developer;AI+Application+Builder;MERN+TypeScript+%E2%80%A2+Python+%E2%80%A2+Java;" alt="Typing SVG" />
 </a>
 
 <br/>
