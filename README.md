@@ -177,10 +177,6 @@ Food-ordering platform with restaurant browsing, cart management, order placemen
 
 <br/><br/>
 
-<img src="https://ghchart.rshah.org/7C3AED/xhusain" width="100%" alt="Contribution chart" />
-
-<br/><br/>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xhusain/xhusain/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/xhusain/xhusain/output/github-snake.svg" />
