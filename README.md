@@ -18,28 +18,22 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:3B82F6,100:06B6D4&height=3&section=header" width="100%" alt="" />
 
-## 🚀 About me
+## About me
 
 ```ts
 const hussain = {
   role:      "Full-Stack Developer",
   focus:     ["AI agents", "end-to-end web apps", "APIs"],
   languages: ["TypeScript", "Python", "Java"],
-  building:  "multi-agent tooling that replaces manual work",
-  motto:     "the hard part is the domain, not the framework"
+  building:  "anything",
+  motto:     "still figuring it out lol"
 };
 ```
 
-- 🧠 Building **multi-agent AI tooling** — resume tailoring, ATS analysis, automated document generation
-- 🏗️ Comfortable **end to end**: database schema → API → interface
-- 🔭 Currently going deeper on **LLM orchestration** and production-grade **FastAPI** services
-- 🧩 Four shipped full-stack projects across **four different stacks** — I pick the tool the problem wants
-
-<!-- Optional — uncomment and fill in:
-- 🎓 CS student at <university>
-- 📍 <city, country>
-- 💼 Open to internships and freelance work
--->
+- Building **multi-agent AI tooling** — resume tailoring, ATS analysis, automated document generation
+- Comfortable **end to end**: database schema → API → interface
+- Currently going deeper on **LLM orchestration** and production-grade **FastAPI** services
+- Four shipped full-stack projects across **four different stacks** — I pick the tool the problem wants
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:3B82F6,100:06B6D4&height=3&section=header" width="100%" alt="" />
 
@@ -110,7 +104,7 @@ const hussain = {
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:3B82F6,100:06B6D4&height=3&section=header" width="100%" alt="" />
 
-## 📂 Featured projects
+## Featured projects                                                                            📂 
 
 <table>
 <tr>
