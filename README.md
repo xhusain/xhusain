@@ -203,10 +203,10 @@ Food-ordering platform with restaurant browsing, cart management, order placemen
 
 <div align="center">
 
-I'm open to interesting problems — internships, collaborations, or just a good technical conversation.
+I'm open to interesting problems — internships, collaborations, or just a good conversation.
 
-<a href="https://linkedin.com/in/REPLACE-ME"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-<a href="mailto:REPLACE-ME@example.com"><img src="https://img.shields.io/badge/Send_an_email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://linkedin.com/in/hussainx"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:hussainabdullah7225@gmail.com"><img src="https://img.shields.io/badge/Send_an_email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:3B82F6,100:7C3AED&height=120&section=footer" width="100%" alt="" />
 
