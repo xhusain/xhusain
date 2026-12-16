@@ -8,7 +8,7 @@
 
 <br/>
 
-<a href="https://linkedin.com/in/hussainx"><img src="https://img.shields.io/badge/LinkedIn-0A0A0A?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="https://linkedin.com/in/hussainx"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="mailto:hussainabdullah7225@gmail.com"><img src="https://img.shields.io/badge/Email-D71921?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://REPLACE-ME.dev"><img src="https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=D71921" alt="Portfolio" /></a>
 
@@ -212,7 +212,7 @@ Food-ordering platform with restaurant browsing, cart management, order placemen
 
 I'm open to interesting problems — internships, collaborations, or just a good conversation.
 
-<a href="https://linkedin.com/in/hussainx"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A0A0A?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="https://linkedin.com/in/hussainx"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="mailto:hussainabdullah7225@gmail.com"><img src="https://img.shields.io/badge/Send_an_email-D71921?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 <br/>
