@@ -8,18 +8,23 @@
 
 <br/>
 
-
 <a href="https://linkedin.com/in/hussainx"><img src="https://img.shields.io/badge/LinkedIn-0A0A0A?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="mailto:hussainabdullah7225@gmail.com"><img src="https://img.shields.io/badge/Email-D71921?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://REPLACE-ME.dev"><img src="https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=D71921" alt="Portfolio" /></a>
-<img src="https://komarev.com/ghpvc/?username=xhusain&style=for-the-badge&color=D71921" alt="Profile views" />
 
 </div>
+
+<br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xhusain/xhusain/main/assets/h-about-dark.svg" />
   <img src="https://raw.githubusercontent.com/xhusain/xhusain/main/assets/h-about-light.svg" width="100%" alt="01 About me" />
 </picture>
+
+- Building **multi-agent AI tooling** — resume tailoring, ATS analysis, automated document generation
+- Comfortable **end to end**: database schema → API → interface
+- Currently going deeper on **LLM orchestration** and production-grade **FastAPI** services
+- Four shipped full-stack projects across **four different stacks** — I pick the tool the problem wants
 
 ```ts
 const hussain = {
@@ -31,74 +36,11 @@ const hussain = {
 };
 ```
 
-- Building **multi-agent AI tooling** — resume tailoring, ATS analysis, automated document generation
-- Comfortable **end to end**: database schema → API → interface
-- Currently going deeper on **LLM orchestration** and production-grade **FastAPI** services
-- Four shipped full-stack projects across **four different stacks** — I pick the tool the problem wants
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xhusain/xhusain/main/assets/h-stack-dark.svg" />
-  <img src="https://raw.githubusercontent.com/xhusain/xhusain/main/assets/h-stack-light.svg" width="100%" alt="02 Tech stack" />
-</picture>
-
-<table>
-<tr>
-<td><b>Languages</b></td>
-<td>
-<img src="https://img.shields.io/badge/TypeScript-0A0A0A?style=flat-square&logo=typescript&logoColor=D71921" alt="TypeScript" />
-<img src="https://img.shields.io/badge/JavaScript-0A0A0A?style=flat-square&logo=javascript&logoColor=D71921" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Python-0A0A0A?style=flat-square&logo=python&logoColor=D71921" alt="Python" />
-<img src="https://img.shields.io/badge/Java-0A0A0A?style=flat-square&logo=openjdk&logoColor=D71921" alt="Java" />
-<img src="https://img.shields.io/badge/SQL-0A0A0A?style=flat-square&logo=mysql&logoColor=D71921" alt="SQL" />
-</td>
-</tr>
-<tr>
-<td><b>Frontend</b></td>
-<td>
-<img src="https://img.shields.io/badge/React-0A0A0A?style=flat-square&logo=react&logoColor=D71921" alt="React" />
-<img src="https://img.shields.io/badge/Next.js-0A0A0A?style=flat-square&logo=nextdotjs&logoColor=D71921" alt="Next.js" />
-<img src="https://img.shields.io/badge/CSS-0A0A0A?style=flat-square&logo=css&logoColor=D71921" alt="CSS" />
-<img src="https://img.shields.io/badge/JSP-0A0A0A?style=flat-square" alt="JSP" />
-</td>
-</tr>
-<tr>
-<td><b>Backend</b></td>
-<td>
-<img src="https://img.shields.io/badge/FastAPI-0A0A0A?style=flat-square&logo=fastapi&logoColor=D71921" alt="FastAPI" />
-<img src="https://img.shields.io/badge/Express-0A0A0A?style=flat-square&logo=express&logoColor=D71921" alt="Express" />
-<img src="https://img.shields.io/badge/Spring_MVC-0A0A0A?style=flat-square&logo=spring&logoColor=D71921" alt="Spring MVC" />
-<img src="https://img.shields.io/badge/Node.js-0A0A0A?style=flat-square&logo=nodedotjs&logoColor=D71921" alt="Node.js" />
-</td>
-</tr>
-<tr>
-<td><b>Data</b></td>
-<td>
-<img src="https://img.shields.io/badge/MongoDB-0A0A0A?style=flat-square&logo=mongodb&logoColor=D71921" alt="MongoDB" />
-<img src="https://img.shields.io/badge/MySQL-0A0A0A?style=flat-square&logo=mysql&logoColor=D71921" alt="MySQL" />
-</td>
-</tr>
-<tr>
-<td><b>AI &amp; automation</b></td>
-<td>
-<img src="https://img.shields.io/badge/Groq-0A0A0A?style=flat-square" alt="Groq" />
-<img src="https://img.shields.io/badge/n8n-0A0A0A?style=flat-square&logo=n8n&logoColor=D71921" alt="n8n" />
-<img src="https://img.shields.io/badge/Multi--agent_workflows-0A0A0A?style=flat-square" alt="Multi-agent workflows" />
-</td>
-</tr>
-<tr>
-<td><b>Tooling</b></td>
-<td>
-<img src="https://img.shields.io/badge/Git-0A0A0A?style=flat-square&logo=git&logoColor=D71921" alt="Git" />
-<img src="https://img.shields.io/badge/Docker-0A0A0A?style=flat-square&logo=docker&logoColor=D71921" alt="Docker" />
-<img src="https://img.shields.io/badge/Maven-0A0A0A?style=flat-square&logo=apachemaven&logoColor=D71921" alt="Maven" />
-<img src="https://img.shields.io/badge/Jenkins-0A0A0A?style=flat-square&logo=jenkins&logoColor=D71921" alt="Jenkins" />
-</td>
-</tr>
-</table>
+<br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xhusain/xhusain/main/assets/h-projects-dark.svg" />
-  <img src="https://raw.githubusercontent.com/xhusain/xhusain/main/assets/h-projects-light.svg" width="100%" alt="03 Featured projects" />
+  <img src="https://raw.githubusercontent.com/xhusain/xhusain/main/assets/h-projects-light.svg" width="100%" alt="02 Featured projects" />
 </picture>
 
 <table>
@@ -156,6 +98,70 @@ Food-ordering platform with restaurant browsing, cart management, order placemen
 </tr>
 </table>
 
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xhusain/xhusain/main/assets/h-stack-dark.svg" />
+  <img src="https://raw.githubusercontent.com/xhusain/xhusain/main/assets/h-stack-light.svg" width="100%" alt="03 Tech stack" />
+</picture>
+
+<table>
+<tr>
+<td><b>Languages</b></td>
+<td>
+<img src="https://img.shields.io/badge/TypeScript-0A0A0A?style=flat-square&logo=typescript&logoColor=D71921" alt="TypeScript" />
+<img src="https://img.shields.io/badge/JavaScript-0A0A0A?style=flat-square&logo=javascript&logoColor=D71921" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Python-0A0A0A?style=flat-square&logo=python&logoColor=D71921" alt="Python" />
+<img src="https://img.shields.io/badge/Java-0A0A0A?style=flat-square&logo=openjdk&logoColor=D71921" alt="Java" />
+<img src="https://img.shields.io/badge/SQL-0A0A0A?style=flat-square&logo=mysql&logoColor=D71921" alt="SQL" />
+</td>
+</tr>
+<tr>
+<td><b>Frontend</b></td>
+<td>
+<img src="https://img.shields.io/badge/React-0A0A0A?style=flat-square&logo=react&logoColor=D71921" alt="React" />
+<img src="https://img.shields.io/badge/Next.js-0A0A0A?style=flat-square&logo=nextdotjs&logoColor=D71921" alt="Next.js" />
+<img src="https://img.shields.io/badge/CSS-0A0A0A?style=flat-square&logo=css&logoColor=D71921" alt="CSS" />
+<img src="https://img.shields.io/badge/JSP-0A0A0A?style=flat-square" alt="JSP" />
+</td>
+</tr>
+<tr>
+<td><b>Backend</b></td>
+<td>
+<img src="https://img.shields.io/badge/FastAPI-0A0A0A?style=flat-square&logo=fastapi&logoColor=D71921" alt="FastAPI" />
+<img src="https://img.shields.io/badge/Express-0A0A0A?style=flat-square&logo=express&logoColor=D71921" alt="Express" />
+<img src="https://img.shields.io/badge/Spring_MVC-0A0A0A?style=flat-square&logo=spring&logoColor=D71921" alt="Spring MVC" />
+<img src="https://img.shields.io/badge/Node.js-0A0A0A?style=flat-square&logo=nodedotjs&logoColor=D71921" alt="Node.js" />
+</td>
+</tr>
+<tr>
+<td><b>Data</b></td>
+<td>
+<img src="https://img.shields.io/badge/MongoDB-0A0A0A?style=flat-square&logo=mongodb&logoColor=D71921" alt="MongoDB" />
+<img src="https://img.shields.io/badge/MySQL-0A0A0A?style=flat-square&logo=mysql&logoColor=D71921" alt="MySQL" />
+</td>
+</tr>
+<tr>
+<td><b>AI &amp; automation</b></td>
+<td>
+<img src="https://img.shields.io/badge/Groq-0A0A0A?style=flat-square" alt="Groq" />
+<img src="https://img.shields.io/badge/n8n-0A0A0A?style=flat-square&logo=n8n&logoColor=D71921" alt="n8n" />
+<img src="https://img.shields.io/badge/Multi--agent_workflows-0A0A0A?style=flat-square" alt="Multi-agent workflows" />
+</td>
+</tr>
+<tr>
+<td><b>Tooling</b></td>
+<td>
+<img src="https://img.shields.io/badge/Git-0A0A0A?style=flat-square&logo=git&logoColor=D71921" alt="Git" />
+<img src="https://img.shields.io/badge/Docker-0A0A0A?style=flat-square&logo=docker&logoColor=D71921" alt="Docker" />
+<img src="https://img.shields.io/badge/Maven-0A0A0A?style=flat-square&logo=apachemaven&logoColor=D71921" alt="Maven" />
+<img src="https://img.shields.io/badge/Jenkins-0A0A0A?style=flat-square&logo=jenkins&logoColor=D71921" alt="Jenkins" />
+</td>
+</tr>
+</table>
+
+<br/>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xhusain/xhusain/main/assets/h-stats-dark.svg" />
   <img src="https://raw.githubusercontent.com/xhusain/xhusain/main/assets/h-stats-light.svg" width="100%" alt="04 GitHub stats" />
@@ -165,7 +171,17 @@ Food-ordering platform with restaurant browsing, cart management, order placemen
 
 <img src="https://streak-stats.demolab.com?user=xhusain&background=000000&border=222222&stroke=262626&ring=D71921&fire=D71921&currStreakNum=F2F2F2&sideNums=F2F2F2&currStreakLabel=D71921&sideLabels=8A8A8A&dates=6E6E6E&border_radius=16" alt="Contribution streak" />
 
-<br/><br/>
+<br/>
+
+<sub>LANGUAGE BREAKDOWN · ALL PUBLIC REPOS</sub>
+
+![JavaScript](https://img.shields.io/badge/JavaScript-31.1%25-D71921?style=flat-square&labelColor=0A0A0A&logo=javascript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-29.3%25-D71921?style=flat-square&labelColor=0A0A0A&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-17.3%25-D71921?style=flat-square&labelColor=0A0A0A&logo=typescript&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-11.2%25-D71921?style=flat-square&labelColor=0A0A0A&logo=css&logoColor=white)
+![Java](https://img.shields.io/badge/Java-10.9%25-D71921?style=flat-square&labelColor=0A0A0A&logo=openjdk&logoColor=white)
+
+<br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xhusain/xhusain/output/github-snake-dark.svg" />
@@ -174,14 +190,6 @@ Food-ordering platform with restaurant browsing, cart management, order placemen
 </picture>
 
 </div>
-
-### Language breakdown
-
-![JavaScript](https://img.shields.io/badge/JavaScript-31.1%25-D71921?style=flat-square&labelColor=0A0A0A&logo=javascript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-29.3%25-D71921?style=flat-square&labelColor=0A0A0A&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-17.3%25-D71921?style=flat-square&labelColor=0A0A0A&logo=typescript&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-11.2%25-D71921?style=flat-square&labelColor=0A0A0A&logo=css&logoColor=white)
-![Java](https://img.shields.io/badge/Java-10.9%25-D71921?style=flat-square&labelColor=0A0A0A&logo=openjdk&logoColor=white)
 
 <!-- These three widgets are commented out because their hosts are currently returning
      errors (github-readme-stats: 503; activity-graph and trophy: 402, Vercel quota
@@ -192,6 +200,8 @@ Food-ordering platform with restaurant browsing, cart management, order placemen
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=xhusain&theme=tokyo-night&hide_border=true&bg_color=00000000&color=7C3AED&line=06B6D4&point=ffffff&area=true" alt="Activity graph" />
 <img src="https://github-profile-trophy.vercel.app/?username=xhusain&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7" alt="Trophies" />
 -->
+
+<br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xhusain/xhusain/main/assets/h-connect-dark.svg" />
@@ -205,6 +215,10 @@ I'm open to interesting problems — internships, collaborations, or just a good
 <a href="https://linkedin.com/in/hussainx"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A0A0A?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="mailto:hussainabdullah7225@gmail.com"><img src="https://img.shields.io/badge/Send_an_email-D71921?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
+<br/>
+
 <img src="assets/footer.svg" width="100%" alt="Thanks for stopping by" />
+
+<img src="https://komarev.com/ghpvc/?username=xhusain&style=for-the-badge&color=D71921" alt="Profile views" />
 
 </div>

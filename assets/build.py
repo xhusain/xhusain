@@ -155,9 +155,9 @@ def heading(index, title, ink):
     W, H, P = 1200, 64, 6
     x = 0
     body = [dots(index, x, 11, P, 2.3, RED)]
-    x += width(index, P) + 3 * P
+    x += width(index, P) + 9 * P   # clear gap between the number and the title
     body.append(dots(title, x, 11, P, 2.3, ink))
-    x += width(title, P) + 4 * P
+    x += width(title, P) + 6 * P
     rule = "".join(f'<circle cx="{cx}" cy="32" r="2"/>' for cx in range(int(x), W - 4, 14))
     body.append(f'<g fill="{RULE}">{rule}</g>')
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" '
@@ -175,13 +175,8 @@ def footer():
     return card(W, H, body, 11, "Thanks for stopping by")
 
 
-def bullet():
-    return ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10" width="10" '
-            f'height="10"><circle cx="5" cy="5" r="4.2" fill="{RED}"/></svg>\n')
-
-
-SECTIONS = [("01", "ABOUT ME", "about"), ("02", "TECH STACK", "stack"),
-            ("03", "FEATURED PROJECTS", "projects"), ("04", "GITHUB STATS", "stats"),
+SECTIONS = [("01", "ABOUT ME", "about"), ("02", "FEATURED PROJECTS", "projects"),
+            ("03", "TECH STACK", "stack"), ("04", "GITHUB STATS", "stats"),
             ("05", "LET'S CONNECT", "connect")]
 
 if __name__ == "__main__":
