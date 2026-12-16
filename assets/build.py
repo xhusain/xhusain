@@ -181,7 +181,11 @@ SECTIONS = [("01", "ABOUT ME", "about"), ("02", "FEATURED PROJECTS", "projects")
             ("05", "LET'S CONNECT", "connect")]
 
 if __name__ == "__main__":
-    files = {"header.svg": header(), "footer.svg": footer()}
+    # spacer.svg: a wide, transparent 1px strip. Floated across the tech-stack
+    # table it makes GitHub stretch that table to the full README width.
+    spacer = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 4000 1" '
+              'width="4000" height="1"></svg>\n')
+    files = {"header.svg": header(), "footer.svg": footer(), "spacer.svg": spacer}
     for idx, title, slug in SECTIONS:
         files[f"h-{slug}-dark.svg"] = heading(idx, title, WHITE)
         files[f"h-{slug}-light.svg"] = heading(idx, title, INK)

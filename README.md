@@ -112,6 +112,7 @@ Food-ordering platform with restaurant browsing, cart management, order placemen
 <tr>
 <td><b>Languages</b></td>
 <td>
+<img align="left" width="95%" height="1" src="assets/spacer.svg" alt="" />
 <img src="https://img.shields.io/badge/TypeScript-0A0A0A?style=flat-square&logo=typescript&logoColor=D71921" alt="TypeScript" />
 <img src="https://img.shields.io/badge/JavaScript-0A0A0A?style=flat-square&logo=javascript&logoColor=D71921" alt="JavaScript" />
 <img src="https://img.shields.io/badge/Python-0A0A0A?style=flat-square&logo=python&logoColor=D71921" alt="Python" />
@@ -145,7 +146,7 @@ Food-ordering platform with restaurant browsing, cart management, order placemen
 </td>
 </tr>
 <tr>
-<td><b>AI &amp; automation</b></td>
+<td><b>AI&nbsp;&amp;&nbsp;automation</b></td>
 <td>
 <img src="https://img.shields.io/badge/Groq-0A0A0A?style=flat-square" alt="Groq" />
 <img src="https://img.shields.io/badge/n8n-0A0A0A?style=flat-square&logo=n8n&logoColor=D71921" alt="n8n" />
