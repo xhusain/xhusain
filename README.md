@@ -1,24 +1,25 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:3B82F6,100:06B6D4&height=200&section=header&text=Hussain%20Abdullah&fontSize=44&fontColor=ffffff&fontAlignY=34&desc=Full-Stack%20Developer%20%C2%B7%20AI%20Applications&descAlignY=54&descSize=16" width="100%" alt="Hussain Abdullah" />
+<img src="assets/header.svg" width="100%" alt="Hussain Abdullah — Full-Stack Developer · AI Applications" />
 
 <a href="https://github.com/xhusain">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=7C3AED&center=true&vCenter=true&width=620&lines=Full-Stack+Developer;AI+Application+Builder;MERN+%E2%80%A2+TypeScript+%E2%80%A2+Python+%E2%80%A2+Java;" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Doto&weight=800&size=26&duration=3000&pause=800&color=D71921&center=true&vCenter=true&width=720&lines=Full-Stack+Developer;AI+Application+Builder;MERN+%E2%80%A2+TypeScript+%E2%80%A2+Python+%E2%80%A2+Java;" alt="Typing SVG" />
 </a>
 
 <br/>
 
 
-<a href="https://linkedin.com/in/hussainx"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-<a href="mailto:hussainabdullah7225@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://REPLACE-ME.dev"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<img src="https://komarev.com/ghpvc/?username=xhusain&style=for-the-badge&color=06B6D4" alt="Profile views" />
+<a href="https://linkedin.com/in/hussainx"><img src="https://img.shields.io/badge/LinkedIn-0A0A0A?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:hussainabdullah7225@gmail.com"><img src="https://img.shields.io/badge/Email-D71921?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://REPLACE-ME.dev"><img src="https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=D71921" alt="Portfolio" /></a>
+<img src="https://komarev.com/ghpvc/?username=xhusain&style=for-the-badge&color=D71921" alt="Profile views" />
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:3B82F6,100:06B6D4&height=3&section=header" width="100%" alt="" />
-
-## About me
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xhusain/xhusain/main/assets/h-about-dark.svg" />
+  <img src="https://raw.githubusercontent.com/xhusain/xhusain/main/assets/h-about-light.svg" width="100%" alt="01 About me" />
+</picture>
 
 ```ts
 const hussain = {
@@ -35,76 +36,70 @@ const hussain = {
 - Currently going deeper on **LLM orchestration** and production-grade **FastAPI** services
 - Four shipped full-stack projects across **four different stacks** — I pick the tool the problem wants
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:3B82F6,100:06B6D4&height=3&section=header" width="100%" alt="" />
-
-## Tech stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=ts,js,python,java,react,nextjs,nodejs,express&theme=dark" alt="Languages and frameworks" />
-<br/>
-<img src="https://skillicons.dev/icons?i=fastapi,spring,mongodb,mysql,docker,git,jenkins,maven&theme=dark" alt="Backend and tooling" />
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xhusain/xhusain/main/assets/h-stack-dark.svg" />
+  <img src="https://raw.githubusercontent.com/xhusain/xhusain/main/assets/h-stack-light.svg" width="100%" alt="02 Tech stack" />
+</picture>
 
 <table>
 <tr>
 <td><b>Languages</b></td>
 <td>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL" />
+<img src="https://img.shields.io/badge/TypeScript-0A0A0A?style=flat-square&logo=typescript&logoColor=D71921" alt="TypeScript" />
+<img src="https://img.shields.io/badge/JavaScript-0A0A0A?style=flat-square&logo=javascript&logoColor=D71921" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Python-0A0A0A?style=flat-square&logo=python&logoColor=D71921" alt="Python" />
+<img src="https://img.shields.io/badge/Java-0A0A0A?style=flat-square&logo=openjdk&logoColor=D71921" alt="Java" />
+<img src="https://img.shields.io/badge/SQL-0A0A0A?style=flat-square&logo=mysql&logoColor=D71921" alt="SQL" />
 </td>
 </tr>
 <tr>
 <td><b>Frontend</b></td>
 <td>
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-<img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS" />
-<img src="https://img.shields.io/badge/JSP-007396?style=flat-square" alt="JSP" />
+<img src="https://img.shields.io/badge/React-0A0A0A?style=flat-square&logo=react&logoColor=D71921" alt="React" />
+<img src="https://img.shields.io/badge/Next.js-0A0A0A?style=flat-square&logo=nextdotjs&logoColor=D71921" alt="Next.js" />
+<img src="https://img.shields.io/badge/CSS-0A0A0A?style=flat-square&logo=css&logoColor=D71921" alt="CSS" />
+<img src="https://img.shields.io/badge/JSP-0A0A0A?style=flat-square" alt="JSP" />
 </td>
 </tr>
 <tr>
 <td><b>Backend</b></td>
 <td>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
-<img src="https://img.shields.io/badge/Spring_MVC-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring MVC" />
-<img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/FastAPI-0A0A0A?style=flat-square&logo=fastapi&logoColor=D71921" alt="FastAPI" />
+<img src="https://img.shields.io/badge/Express-0A0A0A?style=flat-square&logo=express&logoColor=D71921" alt="Express" />
+<img src="https://img.shields.io/badge/Spring_MVC-0A0A0A?style=flat-square&logo=spring&logoColor=D71921" alt="Spring MVC" />
+<img src="https://img.shields.io/badge/Node.js-0A0A0A?style=flat-square&logo=nodedotjs&logoColor=D71921" alt="Node.js" />
 </td>
 </tr>
 <tr>
 <td><b>Data</b></td>
 <td>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+<img src="https://img.shields.io/badge/MongoDB-0A0A0A?style=flat-square&logo=mongodb&logoColor=D71921" alt="MongoDB" />
+<img src="https://img.shields.io/badge/MySQL-0A0A0A?style=flat-square&logo=mysql&logoColor=D71921" alt="MySQL" />
 </td>
 </tr>
 <tr>
 <td><b>AI &amp; automation</b></td>
 <td>
-<img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" alt="Groq" />
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
-<img src="https://img.shields.io/badge/Multi--agent_workflows-7C3AED?style=flat-square" alt="Multi-agent workflows" />
+<img src="https://img.shields.io/badge/Groq-0A0A0A?style=flat-square" alt="Groq" />
+<img src="https://img.shields.io/badge/n8n-0A0A0A?style=flat-square&logo=n8n&logoColor=D71921" alt="n8n" />
+<img src="https://img.shields.io/badge/Multi--agent_workflows-0A0A0A?style=flat-square" alt="Multi-agent workflows" />
 </td>
 </tr>
 <tr>
 <td><b>Tooling</b></td>
 <td>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white" alt="Maven" />
-<img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" alt="Jenkins" />
+<img src="https://img.shields.io/badge/Git-0A0A0A?style=flat-square&logo=git&logoColor=D71921" alt="Git" />
+<img src="https://img.shields.io/badge/Docker-0A0A0A?style=flat-square&logo=docker&logoColor=D71921" alt="Docker" />
+<img src="https://img.shields.io/badge/Maven-0A0A0A?style=flat-square&logo=apachemaven&logoColor=D71921" alt="Maven" />
+<img src="https://img.shields.io/badge/Jenkins-0A0A0A?style=flat-square&logo=jenkins&logoColor=D71921" alt="Jenkins" />
 </td>
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:3B82F6,100:06B6D4&height=3&section=header" width="100%" alt="" />
-
-## Featured projects                                                                             
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xhusain/xhusain/main/assets/h-projects-dark.svg" />
+  <img src="https://raw.githubusercontent.com/xhusain/xhusain/main/assets/h-projects-light.svg" width="100%" alt="03 Featured projects" />
+</picture>
 
 <table>
 <tr>
@@ -114,11 +109,11 @@ const hussain = {
 
 AI job-application assistant. Multi-agent resume tailoring, ATS keyword analysis, generated cover letters, application scoring and DOCX export — plus an alternative n8n automation workflow.
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
-<img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" alt="Groq" />
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
+<img src="https://img.shields.io/badge/Python-0A0A0A?style=flat-square&logo=python&logoColor=D71921" alt="Python" />
+<img src="https://img.shields.io/badge/FastAPI-0A0A0A?style=flat-square&logo=fastapi&logoColor=D71921" alt="FastAPI" />
+<img src="https://img.shields.io/badge/React-0A0A0A?style=flat-square&logo=react&logoColor=D71921" alt="React" />
+<img src="https://img.shields.io/badge/Groq-0A0A0A?style=flat-square" alt="Groq" />
+<img src="https://img.shields.io/badge/n8n-0A0A0A?style=flat-square&logo=n8n&logoColor=D71921" alt="n8n" />
 
 </td>
 <td width="50%" valign="top">
@@ -127,10 +122,10 @@ AI job-application assistant. Multi-agent resume tailoring, ATS keyword analysis
 
 Role-based scheduling for patients and doctors. Authentication, patient and doctor management, appointment booking, treatment tracking, and email plus in-app notifications.
 
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+<img src="https://img.shields.io/badge/Next.js-0A0A0A?style=flat-square&logo=nextdotjs&logoColor=D71921" alt="Next.js" />
+<img src="https://img.shields.io/badge/TypeScript-0A0A0A?style=flat-square&logo=typescript&logoColor=D71921" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Express-0A0A0A?style=flat-square&logo=express&logoColor=D71921" alt="Express" />
+<img src="https://img.shields.io/badge/MongoDB-0A0A0A?style=flat-square&logo=mongodb&logoColor=D71921" alt="MongoDB" />
 
 </td>
 </tr>
@@ -141,9 +136,9 @@ Role-based scheduling for patients and doctors. Authentication, patient and doct
 
 Allergy profile management with food-safety checking, result history tracking, and weather-based allergy guidance.
 
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/REST_API-025E8C?style=flat-square&logo=fastapi&logoColor=white" alt="REST API" />
+<img src="https://img.shields.io/badge/JavaScript-0A0A0A?style=flat-square&logo=javascript&logoColor=D71921" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Node.js-0A0A0A?style=flat-square&logo=nodedotjs&logoColor=D71921" alt="Node.js" />
+<img src="https://img.shields.io/badge/REST_API-0A0A0A?style=flat-square&logo=fastapi&logoColor=D71921" alt="REST API" />
 
 </td>
 <td width="50%" valign="top">
@@ -152,22 +147,23 @@ Allergy profile management with food-safety checking, result history tracking, a
 
 Food-ordering platform with restaurant browsing, cart management, order placement and admin dashboards. Maven build, Jenkins deployment.
 
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-<img src="https://img.shields.io/badge/Spring_MVC-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring MVC" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-<img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" alt="Jenkins" />
+<img src="https://img.shields.io/badge/Java-0A0A0A?style=flat-square&logo=openjdk&logoColor=D71921" alt="Java" />
+<img src="https://img.shields.io/badge/Spring_MVC-0A0A0A?style=flat-square&logo=spring&logoColor=D71921" alt="Spring MVC" />
+<img src="https://img.shields.io/badge/MySQL-0A0A0A?style=flat-square&logo=mysql&logoColor=D71921" alt="MySQL" />
+<img src="https://img.shields.io/badge/Jenkins-0A0A0A?style=flat-square&logo=jenkins&logoColor=D71921" alt="Jenkins" />
 
 </td>
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:3B82F6,100:06B6D4&height=3&section=header" width="100%" alt="" />
-
-## GitHub stats
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xhusain/xhusain/main/assets/h-stats-dark.svg" />
+  <img src="https://raw.githubusercontent.com/xhusain/xhusain/main/assets/h-stats-light.svg" width="100%" alt="04 GitHub stats" />
+</picture>
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=xhusain&theme=tokyonight&hide_border=true&background=00000000&ring=7C3AED&fire=06B6D4&currStreakLabel=7C3AED" alt="Contribution streak" />
+<img src="https://streak-stats.demolab.com?user=xhusain&background=000000&border=222222&stroke=262626&ring=D71921&fire=D71921&currStreakNum=F2F2F2&sideNums=F2F2F2&currStreakLabel=D71921&sideLabels=8A8A8A&dates=6E6E6E&border_radius=16" alt="Contribution streak" />
 
 <br/><br/>
 
@@ -181,11 +177,11 @@ Food-ordering platform with restaurant browsing, cart management, order placemen
 
 ### Language breakdown
 
-![JavaScript](https://img.shields.io/badge/JavaScript-31.1%25-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-29.3%25-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-17.3%25-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-11.2%25-1572B6?style=flat-square&logo=css&logoColor=white)
-![Java](https://img.shields.io/badge/Java-10.9%25-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-31.1%25-D71921?style=flat-square&labelColor=0A0A0A&logo=javascript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-29.3%25-D71921?style=flat-square&labelColor=0A0A0A&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-17.3%25-D71921?style=flat-square&labelColor=0A0A0A&logo=typescript&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-11.2%25-D71921?style=flat-square&labelColor=0A0A0A&logo=css&logoColor=white)
+![Java](https://img.shields.io/badge/Java-10.9%25-D71921?style=flat-square&labelColor=0A0A0A&logo=openjdk&logoColor=white)
 
 <!-- These three widgets are commented out because their hosts are currently returning
      errors (github-readme-stats: 503; activity-graph and trophy: 402, Vercel quota
@@ -197,17 +193,18 @@ Food-ordering platform with restaurant browsing, cart management, order placemen
 <img src="https://github-profile-trophy.vercel.app/?username=xhusain&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7" alt="Trophies" />
 -->
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:3B82F6,100:06B6D4&height=3&section=header" width="100%" alt="" />
-
-## Let's connect
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xhusain/xhusain/main/assets/h-connect-dark.svg" />
+  <img src="https://raw.githubusercontent.com/xhusain/xhusain/main/assets/h-connect-light.svg" width="100%" alt="05 Let's connect" />
+</picture>
 
 <div align="center">
 
 I'm open to interesting problems — internships, collaborations, or just a good conversation.
 
-<a href="https://linkedin.com/in/hussainx"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-<a href="mailto:hussainabdullah7225@gmail.com"><img src="https://img.shields.io/badge/Send_an_email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://linkedin.com/in/hussainx"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A0A0A?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:hussainabdullah7225@gmail.com"><img src="https://img.shields.io/badge/Send_an_email-D71921?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:3B82F6,100:7C3AED&height=120&section=footer" width="100%" alt="" />
+<img src="assets/footer.svg" width="100%" alt="Thanks for stopping by" />
 
 </div>
