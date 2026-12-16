@@ -1,3 +1,6 @@
+# Regenerates the red contribution-snake SVGs on the `output` branch
+# every 12 hours and on each push to main.
+
 name: Generate contribution snake
 
 on:

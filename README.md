@@ -1,3 +1,6 @@
+<!-- Profile README for github.com/xhusain. The dot-matrix header, headings and
+     footer are SVGs in assets/ — edit assets/build.py and run it to regenerate. -->
+
 <div align="center">
 
 <img src="assets/header.svg" width="100%" alt="Hussain Abdullah — Full-Stack Developer · AI Applications" />

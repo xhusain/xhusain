@@ -5,6 +5,7 @@ font file at all and render identically everywhere (GitHub serves README
 images in a sandbox that cannot load external fonts).
 
 Run from the repo root:   python assets/build.py
+To change the wording, edit header(), footer() or SECTIONS below.
 """
 from pathlib import Path
 
