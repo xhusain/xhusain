@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Hussain Abdullah — Full-Stack Developer · AI Applications" />
+<img src="assets/header.svg" width="100%" alt="Hussain Abdullah — Software Engineer · Full-Stack Developer" />
 
 <a href="https://github.com/xhusain">
   <img src="https://readme-typing-svg.demolab.com?font=Doto&weight=800&size=26&duration=3000&pause=800&color=D71921&center=true&vCenter=true&width=720&lines=Full-Stack+Developer;Software+Engineer;MERN+%E2%80%A2+TypeScript+%E2%80%A2+Python+%E2%80%A2+Java;" alt="Typing SVG" />
@@ -54,19 +54,6 @@ const hussain = {
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 [ApplyWise](https://github.com/xhusain/ApplyWise)
-
-AI job-application assistant. Multi-agent resume tailoring, ATS keyword analysis, generated cover letters, application scoring and DOCX export — plus an alternative n8n automation workflow.
-
-<img src="https://img.shields.io/badge/Python-0A0A0A?style=flat-square&logo=python&logoColor=D71921" alt="Python" />
-<img src="https://img.shields.io/badge/FastAPI-0A0A0A?style=flat-square&logo=fastapi&logoColor=D71921" alt="FastAPI" />
-<img src="https://img.shields.io/badge/React-0A0A0A?style=flat-square&logo=react&logoColor=D71921" alt="React" />
-<img src="https://img.shields.io/badge/Groq-0A0A0A?style=flat-square" alt="Groq" />
-<img src="https://img.shields.io/badge/n8n-0A0A0A?style=flat-square&logo=n8n&logoColor=D71921" alt="n8n" />
-
-</td>
-<td width="50%" valign="top">
-
 ### 🏥 [Healthcare Appointment System](https://github.com/xhusain/Healthcare-Appointment-System)
 
 Role-based scheduling for patients and doctors. Authentication, patient and doctor management, appointment booking, treatment tracking, and email plus in-app notifications.
@@ -75,6 +62,18 @@ Role-based scheduling for patients and doctors. Authentication, patient and doct
 <img src="https://img.shields.io/badge/TypeScript-0A0A0A?style=flat-square&logo=typescript&logoColor=D71921" alt="TypeScript" />
 <img src="https://img.shields.io/badge/Express-0A0A0A?style=flat-square&logo=express&logoColor=D71921" alt="Express" />
 <img src="https://img.shields.io/badge/MongoDB-0A0A0A?style=flat-square&logo=mongodb&logoColor=D71921" alt="MongoDB" />
+
+</td>
+<td width="50%" valign="top">
+
+### 🍽️ [MealMovers](https://github.com/xhusain/MealMovers)
+
+Food-ordering platform with restaurant browsing, cart management, order placement and admin dashboards. Maven build, Jenkins deployment.
+
+<img src="https://img.shields.io/badge/Java-0A0A0A?style=flat-square&logo=openjdk&logoColor=D71921" alt="Java" />
+<img src="https://img.shields.io/badge/Spring_MVC-0A0A0A?style=flat-square&logo=spring&logoColor=D71921" alt="Spring MVC" />
+<img src="https://img.shields.io/badge/MySQL-0A0A0A?style=flat-square&logo=mysql&logoColor=D71921" alt="MySQL" />
+<img src="https://img.shields.io/badge/Jenkins-0A0A0A?style=flat-square&logo=jenkins&logoColor=D71921" alt="Jenkins" />
 
 </td>
 </tr>
@@ -92,14 +91,15 @@ Allergy profile management with food-safety checking, result history tracking, a
 </td>
 <td width="50%" valign="top">
 
-### 🍽️ [MealMovers](https://github.com/xhusain/MealMovers)
+### 🤖 [ApplyWise](https://github.com/xhusain/ApplyWise)
 
-Food-ordering platform with restaurant browsing, cart management, order placement and admin dashboards. Maven build, Jenkins deployment.
+AI job-application assistant. Multi-agent resume tailoring, ATS keyword analysis, generated cover letters, application scoring and DOCX export — plus an alternative n8n automation workflow.
 
-<img src="https://img.shields.io/badge/Java-0A0A0A?style=flat-square&logo=openjdk&logoColor=D71921" alt="Java" />
-<img src="https://img.shields.io/badge/Spring_MVC-0A0A0A?style=flat-square&logo=spring&logoColor=D71921" alt="Spring MVC" />
-<img src="https://img.shields.io/badge/MySQL-0A0A0A?style=flat-square&logo=mysql&logoColor=D71921" alt="MySQL" />
-<img src="https://img.shields.io/badge/Jenkins-0A0A0A?style=flat-square&logo=jenkins&logoColor=D71921" alt="Jenkins" />
+<img src="https://img.shields.io/badge/Python-0A0A0A?style=flat-square&logo=python&logoColor=D71921" alt="Python" />
+<img src="https://img.shields.io/badge/FastAPI-0A0A0A?style=flat-square&logo=fastapi&logoColor=D71921" alt="FastAPI" />
+<img src="https://img.shields.io/badge/React-0A0A0A?style=flat-square&logo=react&logoColor=D71921" alt="React" />
+<img src="https://img.shields.io/badge/Groq-0A0A0A?style=flat-square" alt="Groq" />
+<img src="https://img.shields.io/badge/n8n-0A0A0A?style=flat-square&logo=n8n&logoColor=D71921" alt="n8n" />
 
 </td>
 </tr>
@@ -143,10 +143,19 @@ Food-ordering platform with restaurant browsing, cart management, order placemen
 </td>
 </tr>
 <tr>
-<td><b>Data</b></td>
+<td><b>Databases</b></td>
 <td>
 <img src="https://img.shields.io/badge/MongoDB-0A0A0A?style=flat-square&logo=mongodb&logoColor=D71921" alt="MongoDB" />
 <img src="https://img.shields.io/badge/MySQL-0A0A0A?style=flat-square&logo=mysql&logoColor=D71921" alt="MySQL" />
+</td>
+</tr>
+<tr>
+<td><b>Engineering Tools</b></td>
+<td>
+<img src="https://img.shields.io/badge/Git-0A0A0A?style=flat-square&logo=git&logoColor=D71921" alt="Git" />
+<img src="https://img.shields.io/badge/Docker-0A0A0A?style=flat-square&logo=docker&logoColor=D71921" alt="Docker" />
+<img src="https://img.shields.io/badge/Maven-0A0A0A?style=flat-square&logo=apachemaven&logoColor=D71921" alt="Maven" />
+<img src="https://img.shields.io/badge/Jenkins-0A0A0A?style=flat-square&logo=jenkins&logoColor=D71921" alt="Jenkins" />
 </td>
 </tr>
 <tr>
@@ -155,15 +164,6 @@ Food-ordering platform with restaurant browsing, cart management, order placemen
 <img src="https://img.shields.io/badge/Groq-0A0A0A?style=flat-square" alt="Groq" />
 <img src="https://img.shields.io/badge/n8n-0A0A0A?style=flat-square&logo=n8n&logoColor=D71921" alt="n8n" />
 <img src="https://img.shields.io/badge/Multi--agent_workflows-0A0A0A?style=flat-square" alt="Multi-agent workflows" />
-</td>
-</tr>
-<tr>
-<td><b>Tooling</b></td>
-<td>
-<img src="https://img.shields.io/badge/Git-0A0A0A?style=flat-square&logo=git&logoColor=D71921" alt="Git" />
-<img src="https://img.shields.io/badge/Docker-0A0A0A?style=flat-square&logo=docker&logoColor=D71921" alt="Docker" />
-<img src="https://img.shields.io/badge/Maven-0A0A0A?style=flat-square&logo=apachemaven&logoColor=D71921" alt="Maven" />
-<img src="https://img.shields.io/badge/Jenkins-0A0A0A?style=flat-square&logo=jenkins&logoColor=D71921" alt="Jenkins" />
 </td>
 </tr>
 </table>
