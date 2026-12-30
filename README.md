@@ -23,18 +23,23 @@
   <img src="https://raw.githubusercontent.com/xhusain/xhusain/main/assets/h-about-light.svg" width="100%" alt="01 About me" />
 </picture>
 
-- Building **multi-agent AI tooling** — resume tailoring, ATS analysis, automated document generation
-- Comfortable **end to end**: database schema → API → interface
-- Currently going deeper on **LLM orchestration** and production-grade **FastAPI** services
-- Four shipped full-stack projects across **four different stacks** — I pick the tool the problem wants
+Software Engineering undergraduate at Air University, Islamabad, graduating in 2027. I enjoy building end-to-end software applications and exploring different aspects of software engineering.
+
+- Building full-stack web applications and backend services.
+- Working with frontend technologies, REST APIs and database-driven systems.
+- Exploring software architecture, authentication and application security.
+- Currently developing projects across JavaScript, TypeScript, Python and Java.
 
 ```ts
 const hussain = {
-  role:      "Full-Stack Developer",
-  focus:     ["AI agents", "end-to-end web apps", "APIs"],
-  languages: ["TypeScript", "Python", "Java"],
-  building:  "anything",
-  motto:     "still figuring it out lol"
+  role: "Software Engineering Student",
+  focus: ["Full-Stack Development", "Backend Engineering"],
+  languages: ["JavaScript", "TypeScript", "Python", "Java"],
+  frontend: ["React", "Next.js"],
+  backend: ["Node.js", "Express", "FastAPI", "Spring MVC"],
+  databases: ["MongoDB", "MySQL"],
+  tools: ["Git", "Docker", "Jenkins"],
+  currentlyLearning: ["System Design", "Software Architecture"]
 };
 ```
 
