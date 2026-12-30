@@ -145,11 +145,11 @@ def header():
     body.append(dots(label, 1110 - lw - 18, 46, 4, 1.4, GREY))
     body.append(pulse(1122, 60, 7))
     body.append(dots(name, x0, 110, P, 4.3, WHITE, sweep=(0.15, 0.02, 3.0)))
-    body.append(dots("FULL-STACK DEVELOPER · AI APPLICATIONS", 66, 222, 4, 1.5, WHITE))
+    body.append(dots("SOFTWARE ENGINEER · FULL-STACK DEVELOPER", 66, 222, 4, 1.5, WHITE))
     body.append(dots("MERN / TYPESCRIPT / PYTHON / JAVA", 66, 280, 4, 1.5, RED))
     est = "EST 2024"
     body.append(dots(est, 1134 - width(est, 4), 280, 4, 1.5, GREY))
-    return card(W, H, "\n".join(body), P, "Hussain Abdullah, full-stack developer, AI applications")
+    return card(W, H, "\n".join(body), P, "Hussain Abdullah, Software Engineer")
 
 
 def heading(index, title, ink):
