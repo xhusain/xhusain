@@ -159,7 +159,7 @@ AI job-application assistant. Multi-agent resume tailoring, ATS keyword analysis
 </td>
 </tr>
 <tr>
-<td><b>AI&nbsp;&amp;&nbsp;automation</b></td>
+<td><b>AI&nbsp;&amp;&nbsp;Automation</b></td>
 <td>
 <img src="https://img.shields.io/badge/Groq-0A0A0A?style=flat-square" alt="Groq" />
 <img src="https://img.shields.io/badge/n8n-0A0A0A?style=flat-square&logo=n8n&logoColor=D71921" alt="n8n" />
