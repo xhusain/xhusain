@@ -6,7 +6,7 @@
 <img src="assets/header.svg" width="100%" alt="Hussain Abdullah — Full-Stack Developer · AI Applications" />
 
 <a href="https://github.com/xhusain">
-  <img src="https://readme-typing-svg.demolab.com?font=Doto&weight=800&size=26&duration=3000&pause=800&color=D71921&center=true&vCenter=true&width=720&lines=Full-Stack+Developer;AI+Application+Builder;MERN+%E2%80%A2+TypeScript+%E2%80%A2+Python+%E2%80%A2+Java;" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Doto&weight=800&size=26&duration=3000&pause=800&color=D71921&center=true&vCenter=true&width=720&lines=Full-Stack+Developer;Software+Engineer;MERN+%E2%80%A2+TypeScript+%E2%80%A2+Python+%E2%80%A2+Java;" alt="Typing SVG" />
 </a>
 
 <br/>
