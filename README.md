@@ -218,8 +218,6 @@ AI job-application assistant. Multi-agent resume tailoring, ATS keyword analysis
 
 <div align="center">
 
-I'm open to interesting problems — internships, collaborations, or just a good conversation.
-
 <a href="https://linkedin.com/in/hussainx"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="mailto:hussainabdullah7225@gmail.com"><img src="https://img.shields.io/badge/Send_an_email-D71921?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
